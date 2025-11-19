@@ -1,0 +1,9 @@
+text
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+statsmodels
+plotly
